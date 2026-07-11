@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para mi niña ❤️</title>
+
+<style>
+body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#8ec5fc,#e0c3fc);
+    font-family:Arial,sans-serif;
+    color:white;
+    text-align:center;
+}
+
+.contenedor{
+    width:90%;
+    max-width:800px;
+    background:rgba(255,255,255,0.15);
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+}
+
+h1{
+    font-size:45px;
+    margin-bottom:20px;
+    text-shadow:3px 3px 6px black;
+}
+
+p{
+    font-size:24px;
+    line-height:1.8;
+}
+
+button{
+    margin-top:25px;
+    padding:18px 40px;
+    font-size:24px;
+    border:none;
+    border-radius:30px;
+    background:#ff4081;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#e91e63;
+}
+
+#mensaje{
+    margin-top:30px;
+    font-size:28px;
+    font-weight:bold;
+    text-shadow:2px 2px 5px black;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h1>🌸 Para mi niña 🌸</h1>
+
+<p>
+Hola, mi niña. ❤️<br><br>
+
+Solo quería hacerte este pequeño detalle para recordarte lo especial que eres para mí. Gracias por estar siempre, por regalarme tu amistad, tus sonrisas y por hacer mis días mucho más felices. 💖<br><br>
+
+Espero que nunca cambies, porque eres una persona increíble y muy importante para mí. Deseo que siempre tengas muchos motivos para sonreír y que todos tus sueños se hagan realidad. ✨<br><br>
+
+<b style="font-size:30px;">
+Te amo, mi niña. ❤️
+</b>
+
+</p>
+
+<button onclick="mostrarMensaje()">Presiona aquí 💕</button>
+
+<div id="mensaje"></div>
+
+</div>
+
+<script>
+function mostrarMensaje(){
+    document.getElementById("mensaje").innerHTML =
+    "💖 Gracias por existir. Eres una persona maravillosa. Te amo mucho, mi niña. ❤️🌹";
+}
+</script>
+
+</body>
+</html>
